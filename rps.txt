@@ -1,0 +1,17 @@
+makeChoiceEvent - three buttons - add tags
+	- tempButton = sender as Button // playerChoice should equal to (string)tempButton.tag 
+	- lblCPU + PLAYER = updatetextandimage
+	
+string for both choices
+string array - rpspsr
+int scores for both
+bool gameOver?
+random for npc choice
+string draw - for checkGame()
+
+switch case string priv method(updatetextandimage) for images (parameters = string text and picBox)
+	- string word = null // set as null as default
+	
+checkGame method - identify npc or player won
+
+
